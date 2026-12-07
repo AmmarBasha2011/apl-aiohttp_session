@@ -1,0 +1,20 @@
+{
+  "name": "aiohttp_session",
+  "package": "aiohttp-session",
+  "version": "1.0.0",
+  "title": "مكتبة aiohttp_session — مكتبة aiohttp_session للغة APL للغة APL",
+  "description": "مكتبة aiohttp_session للغة APL. كلمات عربية للغة APL تلف حزمة aiohttp_session.",
+  "entry": "aiohttp_session_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiohttp-session"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiohttp_session"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiohttp_session"
+}
